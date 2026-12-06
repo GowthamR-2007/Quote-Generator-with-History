@@ -1,117 +1,32 @@
 # ✨ Quote Generator with History
 
-A full-stack web application that generates random inspirational quotes using an external API and stores every generated quote in MongoDB for future reference.
+A full-stack web application that generates random inspirational quotes using an external API and stores them in MongoDB for future reference.
 
-## 🚀 Features
-
-- Generate random inspirational quotes.
-- Fetch quotes from an external API.
-- Display quote and author details.
-- Automatically save generated quotes in MongoDB.
-- View previously generated quotes in History.
+### 🚀 Features
+- Generate random quotes.
+- Display quote and author.
+- Save quotes in MongoDB.
+- View quote history.
 - Copy quotes to clipboard.
-- Responsive and user-friendly interface.
-- Persistent quote history.
+- Responsive user interface.
 
-## 🛠️ Tech Stack
+### 🛠️ Tech Stack
+HTML, CSS, JavaScript, Node.js, Express.js, MongoDB Atlas.
 
-**Frontend**
-- HTML5
-- CSS3
-- JavaScript
+### 🌐 Project Links
+- **Live Website:** `https://your-render-live-link.onrender.com`
+- **GitHub Repository:** https://github.com/GowthamR-2007/Quote-Generator-with-History
 
-**Backend**
-- Node.js
-- Express.js
-
-**Database**
-- MongoDB Atlas
-- Mongoose
-
-**External API**
-- DummyJSON Quotes API
-
-## 📁 Project Structure
-
-```text
-Quote-Generator/
-│
-├── models/
-│   └── quoteModel.js
-│
-├── public/
-│   ├── index.html
-│   ├── style.css
-│   └── script.js
-│
-├── .env
-├── .gitignore
-├── package.json
-├── package-lock.json
-└── server.js
-```
-
-## ⚙️ Installation and Setup
-
-1. Clone the repository:
-
-```bash
-git clone https://github.com/GowthamR-2007/Quote-Generator-with-History.git
-```
-
-2. Navigate to the project folder:
-
-```bash
-cd Quote-Generator-with-History
-```
-
-3. Install dependencies:
+### ⚙️ Run Locally
 
 ```bash
 npm install
-```
-
-4. Create a `.env` file in the root directory:
-
-```env
-PORT=5000
-MONGO_URI=your_mongodb_connection_string
-```
-
-5. Start the development server:
-
-```bash
 npm run dev
 ```
 
-6. Open your browser:
+Create a `.env` file with your MongoDB connection string before running.
 
-```text
-http://localhost:5000
-```
-
-## 🔗 API Endpoints
-
-| Method | Endpoint | Description |
-|---|---|---|
-| GET | `/api/test` | Test API |
-| GET | `/api/quote` | Generate and save a random quote |
-| GET | `/api/history` | Retrieve saved quote history |
-
-## 🌐 External API
-
-[DummyJSON Quotes API](https://dummyjson.com/quotes/random)
-
-## 🎯 Project Objective
-
-The main objective of this project is to understand external API integration, backend development, database connectivity, and persistent data storage using MongoDB.
-
-## 👨‍💻 Developer
-
+### 👨‍💻 Developer
 **Gowtham R-2007**
 
-GitHub: [GowthamR-2007](https://github.com/GowthamR-2007)
-
----
-
-⭐ If you find this project useful, consider giving it a star!
+⭐ Built to learn API Integration, Backend Development and Database Management.
