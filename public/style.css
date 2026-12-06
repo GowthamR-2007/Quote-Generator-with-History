@@ -1,0 +1,204 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #f5f4ef;
+    color: #252b27;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 850px;
+    margin: auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    color: #254c3b;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #777e77;
+    font-size: 15px;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.quote-card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 45px 35px;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.06);
+    border: 1px solid #e8e9e3;
+}
+
+.quote-icon {
+    font-family: 'Playfair Display', serif;
+    font-size: 75px;
+    color: #91a88f;
+    line-height: 1;
+}
+
+#quoteText {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    line-height: 1.7;
+    margin: 15px 0 25px;
+    color: #344b3c;
+}
+
+#quoteAuthor {
+    color: #789078;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+button {
+    border: none;
+    padding: 13px 25px;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#newQuoteBtn {
+    background: #315d45;
+    color: white;
+}
+
+#newQuoteBtn:hover {
+    background: #244633;
+    transform: translateY(-2px);
+}
+
+#copyBtn {
+    background: #e9eee5;
+    color: #315d45;
+}
+
+#copyBtn:hover {
+    background: #dce7d7;
+}
+
+.history-section {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    border: 1px solid #e8e9e3;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.04);
+}
+
+.history-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.history-heading h2 {
+    font-family: 'Playfair Display', serif;
+    color: #315d45;
+    font-size: 25px;
+}
+
+#refreshHistoryBtn {
+    background: #edf1e9;
+    color: #315d45;
+    padding: 10px 17px;
+}
+
+#historyList {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.history-item {
+    background: #f7f8f4;
+    padding: 20px;
+    border-radius: 12px;
+    border-left: 4px solid #789078;
+}
+
+.history-item p {
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    line-height: 1.6;
+    color: #344b3c;
+    margin-bottom: 10px;
+}
+
+.history-item h4 {
+    font-size: 13px;
+    color: #82917f;
+}
+
+.empty {
+    color: #929990;
+    text-align: center;
+    padding: 20px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 35px;
+    color: #929990;
+    font-size: 12px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 25px 15px;
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    .quote-card {
+        padding: 30px 20px;
+    }
+
+    #quoteText {
+        font-size: 21px;
+    }
+
+    .history-section {
+        padding: 20px;
+    }
+
+    .history-heading h2 {
+        font-size: 21px;
+    }
+}

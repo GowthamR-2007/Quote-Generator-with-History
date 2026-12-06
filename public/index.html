@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quote Generator with History</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Quote Generator</h1>
+            <p>Find inspiration, one quote at a time.</p>
+        </header>
+
+        <main>
+            <section class="quote-card">
+                <div class="quote-icon">“</div>
+
+                <p id="quoteText">
+                    Click the button to generate a quote.
+                </p>
+
+                <h3 id="quoteAuthor">— Unknown</h3>
+
+                <div class="buttons">
+                    <button id="newQuoteBtn">New Quote</button>
+                    <button id="copyBtn">Copy Quote</button>
+                </div>
+            </section>
+
+            <section class="history-section">
+                <div class="history-heading">
+                    <h2>Quote History</h2>
+                    <button id="refreshHistoryBtn">Refresh</button>
+                </div>
+
+                <div id="historyList">
+                    <p class="empty">No history available.</p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Quote Generator with History | Built with Node.js & MongoDB</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
